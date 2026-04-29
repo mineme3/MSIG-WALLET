@@ -14,6 +14,7 @@ Foundry consists of:
 https://book.getfoundry.sh/
 
 ## Usage
+### MultiSigWallet deployed at: 0xfBc0e3CcEf40756701173a22F0AfC16F2D7e4829
 
 ### Build
 
@@ -60,7 +61,7 @@ $ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --pri
 ```shell
 $ export SEPOLIA_RPC="uour_rpc_url"  # or your Infura/public endpoint
 $ export PRIVATE_KEY=your_private_key
-$ forge script script/Deploy.s.sol:DeployScript --rpc-url $SEPOLIA_RPC --private-key $PRIVATE_KEY --broadcast
+$ forge script script/Deploy.s.sol:DeployMultiSig --rpc-url $SEPOLIA_RPC --private-key $PRIVATE_KEY --broadcast
 ```
 
 ### Cast
